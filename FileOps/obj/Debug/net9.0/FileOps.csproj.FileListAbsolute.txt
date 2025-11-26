@@ -1,0 +1,11 @@
+C:\Users\keef2\SourceCode\FileOps\bin\Debug\net9.0\FileOps.deps.json
+C:\Users\keef2\SourceCode\FileOps\bin\Debug\net9.0\FileOps.dll
+C:\Users\keef2\SourceCode\FileOps\bin\Debug\net9.0\FileOps.pdb
+C:\Users\keef2\SourceCode\FileOps\obj\Debug\net9.0\FileOps.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\keef2\SourceCode\FileOps\obj\Debug\net9.0\FileOps.AssemblyInfoInputs.cache
+C:\Users\keef2\SourceCode\FileOps\obj\Debug\net9.0\FileOps.AssemblyInfo.cs
+C:\Users\keef2\SourceCode\FileOps\obj\Debug\net9.0\FileOps.csproj.CoreCompileInputs.cache
+C:\Users\keef2\SourceCode\FileOps\obj\Debug\net9.0\FileOps.dll
+C:\Users\keef2\SourceCode\FileOps\obj\Debug\net9.0\refint\FileOps.dll
+C:\Users\keef2\SourceCode\FileOps\obj\Debug\net9.0\FileOps.pdb
+C:\Users\keef2\SourceCode\FileOps\obj\Debug\net9.0\ref\FileOps.dll
